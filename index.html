@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Sorteo X</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+</head>
+<body>
+
+<h1>Sorteo X</h1>
+
+<input
+  id="tweetUrl"
+  placeholder="Pega la URL del post"
+  style="width:100%;padding:10px;"
+>
+
+<br><br>
+
+<button onclick="sortear()">
+  Sortear
+</button>
+
+<div id="resultado"></div>
+
+<script>
+function sortear() {
+    document.getElementById("resultado").innerHTML =
+        "Conexión con API de X pendiente...";
+}
+</script>
+
+</body>
+</html>
+
